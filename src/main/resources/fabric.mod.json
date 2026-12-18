@@ -33,6 +33,10 @@
 		"fabric-api": "*",
       "hypixel-mod-api": "*"
 	},
+	"breaks": {
+    	"adm": "*",
+    	"engineerclient": "*"
+  	},
 	"suggests": {
 		"another-mod": "*"
 	}
